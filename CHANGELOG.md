@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.0 — 2026-12-10
+
+Requires sr2e 0.182.0 (spell category foci).
+
+- Fixed: the **Spell Category Focus** is now a category focus (choose its category on the focus; bonding fixes it) at
+  the core price, Force × 75,000¥, 5/48 hrs, with a 3 × Force bonding cost. Before, it acted as a specific focus and
+  cost nothing. sr2e 0.182.0 repairs copies already in a world.
+- Fixed: the **Specific Spell Focus** costs Force × 45,000¥ (4/48 hrs), the core price; it cost nothing.
+
 ## 0.5.1 — 2026-11-25
 
 Works with sr2e 0.162.0, which prices these powers and applies Mystic Armor and Body Control.

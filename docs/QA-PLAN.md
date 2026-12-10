@@ -18,5 +18,8 @@ Manual checks for a live Foundry world with the sr2e system and this module enab
 
 ## 3. Foci and adept powers
 - [ ] Bond the **Fetish Focus**: it is single-use (spent after the spell it aids).
-- [ ] The Specific and Spirit foci bond and add their dice.
+- [ ] The Specific and Spirit foci bond and add their dice. The Specific Spell Focus costs Force × 45,000¥.
+- [ ] (0.6.0) Drag the **Spell Category Focus** onto a mage: it asks for a category, bonding is 3 × Force, the price is
+      Force × 75,000¥; a combat focus aids Mana Bolt but not a detection spell. A copy from before 0.6.0 in a world
+      becomes a category focus after sr2e 0.182.0 loads (choose its category again).
 - [ ] The six physical adept powers (p.34) drop onto an adept and cost their Magic points.
