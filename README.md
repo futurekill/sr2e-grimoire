@@ -1,6 +1,6 @@
 # Shadowrun 2E: The Grimoire
 
-A Foundry VTT V13 module bringing *The Grimoire, 2nd Edition* (FASA 7903) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The Grimoire's droppable content: six Druid totems, three new focus types, six physical adept powers, and every new spell in the book.
+A Foundry VTT module bringing *The Grimoire, 2nd Edition* (FASA 7903) to the [Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) (`sr2e`). The Grimoire's droppable content: six Druid totems, three new focus types, six physical adept powers, and every new spell in the book.
 
 ## Contents
 
@@ -20,7 +20,7 @@ A Foundry VTT V13 module bringing *The Grimoire, 2nd Edition* (FASA 7903) to the
 
 ## Requirements
 
-- Foundry VTT V13
+- Foundry VTT V13 or V14
 - The `sr2e` system, version 0.11.0 or later
 
 ## Installation

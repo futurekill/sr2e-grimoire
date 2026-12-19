@@ -23,3 +23,6 @@ Manual checks for a live Foundry world with the sr2e system and this module enab
       Force × 75,000¥; a combat focus aids Mana Bolt but not a detection spell. A copy from before 0.6.0 in a world
       becomes a category focus after sr2e 0.182.0 loads (choose its category again).
 - [ ] The six physical adept powers (p.34) drop onto an adept and cost their Magic points.
+
+## Foundry v14
+- [x] On 14.369 every pack opens with no invalid entry (2026-12-19). Repeat on each new v14 build the table moves to.
